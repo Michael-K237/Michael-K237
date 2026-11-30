@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220" role="img" aria-label="System Design: Trade-offs written down, not guessed.">
+  <defs>
+    <style>
+      .n { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .k { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 500; }
+      .t { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 400; }
+      .m { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-weight: 500; }
+      .w { fill: none; stroke: #2a3038; stroke-width: 1.2; }
+      .nd { fill: #0d1014; stroke: #3a424c; stroke-width: 1.3; }
+      .acc { fill: #7ee7c7; }
+      .accs { fill: none; stroke: #7ee7c7; stroke-width: 1.3; }
+      .rise { opacity: 0; animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .lay { opacity: .25; animation: lay 4.5s infinite; } @keyframes lay { 0%,10% { opacity: .25; } 25%,75% { opacity: 1; } 90%,100% { opacity: .25; } }
+        .l2 { animation-delay: .4s; } .l3 { animation-delay: .8s; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="378.5" height="218.5" rx="12" fill="#0a0a0a" stroke="#23272d" stroke-width="1.5"/>
+  <g transform="translate(230,18)"><g transform="translate(64,54)">
+      <polygon points="0,-46 56,-24 0,-2 -56,-24" class="w lay" style="stroke:#7ee7c7"/>
+      <polygon points="0,-24 56,-2 0,20 -56,-2" class="w lay l2"/>
+      <polygon points="0,-2 56,20 0,42 -56,20" class="w lay l3"/>
+    </g></g>
+  <g class="rise">
+    <text x="24" y="40" class="k" font-size="11" fill="#6e7681" letter-spacing="1.8">02</text>
+    <text x="24" y="134" class="n" font-size="20" fill="#fafafa">System Design</text>
+    <text x="24" y="158" class="t" font-size="13" fill="#9aa2ab">Trade-offs written down, not guessed.</text>
+    <text x="24" y="192" class="m" font-size="11" fill="#6e7681">capacity · latency budgets · failure modes</text>
+  </g>
+</svg>

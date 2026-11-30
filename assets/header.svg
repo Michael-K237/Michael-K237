@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Michael — Software Engineer. Distributed systems, cloud infrastructure, system design.">
+  <defs>
+    <style>
+      .n { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .t { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 400; }
+      .k { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 500; }
+      .m { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-weight: 500; }
+
+      .rise { opacity: 0; animation: rise 0.9s cubic-bezier(.2,.7,.2,1) forwards; }
+      .d1 { animation-delay: 0.10s; } .d2 { animation-delay: 0.35s; } .d3 { animation-delay: 0.60s; } .d4 { animation-delay: 0.85s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+      .grid { animation: drift 24s linear infinite; }
+      @keyframes drift { from { transform: translate(0,0); } to { transform: translate(-40px,-40px); } }
+
+      .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.4s ease-out infinite; }
+      @keyframes ring { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
+
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      /* cycling terminal lines: 3 lines × 4s */
+      .cy { opacity: 0; animation: cycle 12s infinite; }
+      .c2 { animation-delay: 4s; } .c3 { animation-delay: 8s; }
+      @keyframes cycle { 0% { opacity: 0; } 3% { opacity: 1; } 30% { opacity: 1; } 33.3% { opacity: 0; } 100% { opacity: 0; } }
+
+      /* follower node flaps down then recovers */
+      .flap { animation: flap 9s infinite; }
+      @keyframes flap { 0%, 55% { opacity: 1; } 58%, 78% { opacity: .18; } 82%, 100% { opacity: 1; } }
+    </style>
+
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#7ee7c7" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7ee7c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mask-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0a0a" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#0a0a0a" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="260" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="#0a0a0a"/>
+    <rect class="grid" x="0" y="0" width="1280" height="340" fill="url(#g)"/>
+    <rect width="1200" height="260" fill="url(#glow)"/>
+    <rect width="760" height="260" fill="url(#mask-fade)"/>
+
+    <!-- ── cluster topology (Raft-style: leader heartbeats to followers) ── -->
+    <g transform="translate(930,130)">
+      <!-- edges -->
+      <g stroke="#2a3038" stroke-width="1.2" fill="none">
+        <path id="e1" d="M0,0 L-130,-62"/>
+        <path id="e2" d="M0,0 L-120,70"/>
+        <path id="e3" d="M0,0 L118,-74"/>
+        <path id="e4" d="M0,0 L132,58"/>
+        <path id="e5" d="M0,0 L6,-100"/>
+        <path d="M-130,-62 L6,-100 L118,-74"/>
+        <path d="M-120,70 L10,98 L132,58"/>
+        <path d="M0,0 L10,98"/>
+        <path d="M-130,-62 L-120,70"/>
+        <path d="M118,-74 L132,58"/>
+      </g>
+      <path id="e6" d="M0,0 L10,98" fill="none"/>
+
+      <!-- heartbeat packets -->
+      <g fill="#7ee7c7">
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0s"><mpath href="#e1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.2s"><mpath href="#e2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.4s"><mpath href="#e3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.6s"><mpath href="#e4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.8s"><mpath href="#e5"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+        <circle r="2.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.0s"><mpath href="#e6"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+      </g>
+
+      <!-- followers -->
+      <g fill="#0d1014" stroke="#3a424c" stroke-width="1.4">
+        <circle cx="-130" cy="-62" r="9"/>
+        <circle cx="6" cy="-100" r="9"/>
+        <circle cx="118" cy="-74" r="9"/>
+        <circle cx="-120" cy="70" r="9"/>
+        <circle cx="10" cy="98" r="9"/>
+        <circle class="flap" cx="132" cy="58" r="9"/>
+      </g>
+      <g fill="#6e7681">
+        <circle cx="-130" cy="-62" r="2.5"/>
+        <circle cx="6" cy="-100" r="2.5"/>
+        <circle cx="118" cy="-74" r="2.5"/>
+        <circle cx="-120" cy="70" r="2.5"/>
+        <circle cx="10" cy="98" r="2.5"/>
+        <circle class="flap" cx="132" cy="58" r="2.5"/>
+      </g>
+
+      <!-- leader -->
+      <circle class="ring" r="14" fill="none" stroke="#7ee7c7" stroke-width="1.2"/>
+      <circle class="ring" r="14" fill="none" stroke="#7ee7c7" stroke-width="1.2" style="animation-delay:1.2s"/>
+      <circle r="14" fill="#0d1014" stroke="#7ee7c7" stroke-width="1.6"/>
+      <circle r="4.5" fill="#7ee7c7"/>
+
+      <text x="24" y="40" class="m" font-size="10.5" fill="#7ee7c7" letter-spacing="1">LEADER</text>
+      <text x="24" y="54" class="m" font-size="10" fill="#4d5560" letter-spacing="0.5">term 42</text>
+      <text x="146" y="80" class="m" font-size="10" fill="#4d5560" letter-spacing="0.5" text-anchor="end">
+        <tspan class="flap">node-5</tspan>
+      </text>
+    </g>
+
+    <!-- ── text ── -->
+    <text x="72" y="96" class="n rise d1" font-size="58" fill="#fafafa" letter-spacing="-1.5">Michael</text>
+    <text x="72" y="134" class="t rise d2" font-size="19" fill="#9aa2ab" letter-spacing="0.1">I design systems that stay up when parts of them go down.</text>
+    <text x="72" y="168" class="k rise d3" font-size="12.5" fill="#6e7681" letter-spacing="1.8">SOFTWARE ENGINEER &#160;/&#160; DISTRIBUTED SYSTEMS &#160;/&#160; CLOUD INFRASTRUCTURE</text>
+
+    <g class="rise d4">
+      <rect x="72" y="190" width="452" height="34" rx="8" fill="#0d1014" stroke="#1f242b"/>
+      <text x="88" y="212" class="m" font-size="12.5" fill="#7ee7c7">$</text>
+      <g class="m" font-size="12.5" fill="#9aa2ab">
+        <text x="104" y="212" class="cy">terraform apply <tspan fill="#4d5560">-auto-approve</tspan> <tspan fill="#7ee7c7">✓ 0 drift</tspan></text>
+        <text x="104" y="212" class="cy c2">kubectl rollout status deploy/api <tspan fill="#7ee7c7">✓ ready</tspan></text>
+        <text x="104" y="212" class="cy c3">go test ./... -race <tspan fill="#7ee7c7">✓ ok</tspan> <tspan fill="#4d5560">0.42s</tspan></text>
+      </g>
+      <rect class="caret" x="506" y="200" width="7" height="15" fill="#7ee7c7" opacity="0.8"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="14" fill="none" stroke="#1f242b" stroke-width="1.5"/>
+</svg>

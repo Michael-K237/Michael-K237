@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220" role="img" aria-label="Distributed Systems: Consistency you can reason about.">
+  <defs>
+    <style>
+      .n { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .k { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 500; }
+      .t { font-family: 'Helvetica Neue', -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 400; }
+      .m { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-weight: 500; }
+      .w { fill: none; stroke: #2a3038; stroke-width: 1.2; }
+      .nd { fill: #0d1014; stroke: #3a424c; stroke-width: 1.3; }
+      .acc { fill: #7ee7c7; }
+      .accs { fill: none; stroke: #7ee7c7; stroke-width: 1.3; }
+      .rise { opacity: 0; animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .vote { animation: vote 4s infinite; } @keyframes vote { 0%,20% { fill: #0d1014; } 30%,80% { fill: #7ee7c7; } 90%,100% { fill: #0d1014; } }
+        .v2 { animation-delay: .25s; } .v3 { animation-delay: .5s; } .v4 { animation-delay: .75s; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="378.5" height="218.5" rx="12" fill="#0a0a0a" stroke="#23272d" stroke-width="1.5"/>
+  <g transform="translate(230,18)"><g transform="translate(64,52)">
+      <circle r="38" class="w" stroke-dasharray="2 4"/>
+      <circle cx="0" cy="-38" r="7" class="nd vote"/><circle cx="36" cy="-12" r="7" class="nd vote v2"/>
+      <circle cx="22" cy="31" r="7" class="nd vote v3"/><circle cx="-22" cy="31" r="7" class="nd vote v4"/>
+      <circle cx="-36" cy="-12" r="7" class="nd"/>
+      <circle r="9" class="nd" style="stroke:#7ee7c7"/><circle r="3.5" class="acc"/>
+    </g></g>
+  <g class="rise">
+    <text x="24" y="40" class="k" font-size="11" fill="#6e7681" letter-spacing="1.8">01</text>
+    <text x="24" y="134" class="n" font-size="20" fill="#fafafa">Distributed Systems</text>
+    <text x="24" y="158" class="t" font-size="13" fill="#9aa2ab">Consistency you can reason about.</text>
+    <text x="24" y="192" class="m" font-size="11" fill="#6e7681">consensus · replication · idempotency</text>
+  </g>
+</svg>

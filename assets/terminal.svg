@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="kubectl get skills: Python, Go, Java, TypeScript, C#/.NET, AWS, Kubernetes, Terraform, Docker, System Design, Distributed Systems — all Running.">
+  <defs>
+    <style>
+      .m { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; font-weight: 500; }
+      .h { fill: #4d5560; }
+      .v { fill: #c9d1d9; }
+      .s { fill: #6e7681; }
+      .ok { fill: #7ee7c7; }
+
+
+      .type { clip-path: inset(0 100% 0 0); animation: type 1.6s steps(37) 0.3s forwards; }
+      @keyframes type { to { clip-path: inset(0 0 0 0); } }
+      .cmdcaret { animation: move 1.6s steps(37) 0.3s forwards, hide .01s 2.0s forwards; }
+      @keyframes move { to { transform: translateX(333px); } }
+      @keyframes hide { to { opacity: 0; } }
+
+      .row { opacity: 0; animation: in .35s ease-out forwards; }
+      @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+
+      .pend { animation: pend .01s forwards; }
+      @keyframes pend { to { opacity: 0; } }
+
+      .live { animation: live 2s ease-in-out infinite; }
+      @keyframes live { 50% { opacity: .35; } }
+
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .late { opacity: 0; animation: show .01s 6.2s forwards; }
+      @keyframes show { to { opacity: 1; } }
+    </style>
+    
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="14" fill="#0a0a0a" stroke="#1f242b" stroke-width="1.5"/>
+  <!-- window chrome -->
+  <g fill="#23272d"><circle cx="26" cy="24" r="5.5"/><circle cx="44" cy="24" r="5.5"/><circle cx="62" cy="24" r="5.5"/></g>
+  <text x="600" y="28" class="m" font-size="11.5" fill="#4d5560" text-anchor="middle" letter-spacing="0.5">michael@prod-cluster: ~</text>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#16191e"/>
+
+  <!-- prompt + command -->
+  <text x="40" y="73" class="m ok" font-size="14">❯</text>
+  <g class="type">
+    <text x="72" y="73" class="m v" font-size="14">kubectl get skills -n michael -o wide</text>
+  </g>
+  <rect class="cmdcaret" x="72" y="60" width="8" height="17" fill="#7ee7c7" opacity="0.85"/>
+
+  <!-- header -->
+  <g class="m row" font-size="12.5" letter-spacing="0.6" style="animation-delay:2.1s">
+    <text x="40" y="110" class="h">NAME</text>
+    <text x="250" y="110" class="h">KIND</text>
+    <text x="440" y="110" class="h">READY</text>
+    <text x="540" y="110" class="h">STATUS</text>
+    <text x="680" y="110" class="h">USED FOR</text>
+  </g>
+
+  <!-- rows: y = 136 + 20*i, delay = 2.3 + 0.28*i -->
+  <g class="m" font-size="13">
+    <g class="row" style="animation-delay:2.30s"><text x="40" y="136" class="v">python</text><text x="250" y="136" class="s">language</text><text x="440" y="136" class="s">1/1</text><text x="540" y="136" class="ok">● Running</text><text x="680" y="136" class="s">data pipelines · ML services · automation</text></g>
+    <g class="row" style="animation-delay:2.58s"><text x="40" y="156" class="v">go</text><text x="250" y="156" class="s">language</text><text x="440" y="156" class="s">1/1</text><text x="540" y="156" class="ok">● Running</text><text x="680" y="156" class="s">high-throughput services · CLIs · operators</text></g>
+    <g class="row" style="animation-delay:2.86s"><text x="40" y="176" class="v">java</text><text x="250" y="176" class="s">language</text><text x="440" y="176" class="s">1/1</text><text x="540" y="176" class="ok">● Running</text><text x="680" y="176" class="s">backend platforms · event-driven systems</text></g>
+    <g class="row" style="animation-delay:3.14s"><text x="40" y="196" class="v">typescript</text><text x="250" y="196" class="s">language</text><text x="440" y="196" class="s">1/1</text><text x="540" y="196" class="ok">● Running</text><text x="680" y="196" class="s">APIs · tooling · full-stack product</text></g>
+    <g class="row" style="animation-delay:3.42s"><text x="40" y="216" class="v">csharp-dotnet</text><text x="250" y="216" class="s">language</text><text x="440" y="216" class="s">1/1</text><text x="540" y="216" class="ok">● Running</text><text x="680" y="216" class="s">enterprise services · ASP.NET Core</text></g>
+    <g class="row" style="animation-delay:3.70s"><text x="40" y="236" class="v">aws · k8s · terraform</text><text x="250" y="236" class="s">platform</text><text x="440" y="236" class="s">3/3</text><text x="540" y="236" class="ok">● Running</text><text x="680" y="236" class="s">infrastructure as code · container orchestration</text></g>
+    <g class="row" style="animation-delay:3.98s"><text x="40" y="256" class="v">docker</text><text x="250" y="256" class="s">runtime</text><text x="440" y="256" class="s">1/1</text><text x="540" y="256" class="ok">● Running</text><text x="680" y="256" class="s">reproducible builds · local parity</text></g>
+    <g class="row" style="animation-delay:4.26s"><text x="40" y="276" class="v">distributed-systems</text><text x="250" y="276" class="s">discipline</text><text x="440" y="276" class="s">1/1</text><text x="540" y="276" class="ok">● Running</text><text x="680" y="276" class="s">consensus · replication · partition tolerance</text></g>
+  </g>
+
+  <!-- final row starts Pending, flips to Running -->
+  <g class="m row" font-size="13" style="animation-delay:4.54s">
+    <text x="40" y="296" class="v">system-design</text><text x="250" y="296" class="s">discipline</text>
+    <text x="440" y="296" class="s">1/1</text>
+    <text x="540" y="296" fill="#d29922" class="pend" style="animation-delay:5.4s">◌ Pending</text>
+    <text x="540" y="296" class="ok late" style="animation-delay:5.4s">● Running</text>
+    <text x="680" y="296" class="s">scalability · trade-offs · failure modes</text>
+  </g>
+
+  <!-- trailing prompt -->
+  <g class="late">
+    <text x="40" y="318" class="m ok" font-size="14">❯</text>
+    <rect class="caret" x="62" y="306" width="8" height="15" fill="#7ee7c7" opacity="0.8"/>
+    <circle class="live" cx="1160" cy="313" r="3.5" fill="#7ee7c7"/>
+    <text x="1148" y="317" class="m s" font-size="11" text-anchor="end" letter-spacing="0.6">9/9 healthy</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+name: snake
+
+# Renders the contribution graph as a snake SVG and publishes it to the `output`
+# branch. The README reads it from raw.githubusercontent.com on that branch.
+
+on:
+  schedule:
+    - cron: "23 */12 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#7ee7c7&color_dots=#161b22,#1d3b33,#2c6152,#4a9c84,#7ee7c7
+            dist/snake-light.svg?color_snake=#1f2328&color_dots=#ebedf0,#c9e9df,#8fd3be,#3fa587,#1a6e57
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
